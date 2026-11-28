@@ -1,0 +1,292 @@
+{
+  "thang": "2026-10",
+  "hoc_ky": "Học kỳ 1 - Năm học 2026 - 2027",
+  "mon_hoc": [
+    {
+      "ma_mon": "650104",
+      "ten_mon": "Truyền thông và giáo dục sức khoẻ",
+      "tin_chi": "2",
+      "lop": "DA23DC, DA23DB",
+      "buoi": [
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "07/10/26 đến 07/10/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "14/10/26 đến 14/10/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "21/10/26 đến 21/10/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "28/10/26 đến 28/10/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650216",
+      "ten_mon": "Độc chất học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "D61.102",
+          "Giảng viên": "P.N.T.Vân",
+          "Thời gian học": "05/10/26 đến 05/10/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "D61.102",
+          "Giảng viên": "P.N.T.Vân",
+          "Thời gian học": "12/10/26 đến 12/10/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "D61.102",
+          "Giảng viên": "P.N.T.Vân",
+          "Thời gian học": "19/10/26 đến 19/10/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "D61.102",
+          "Giảng viên": "P.N.T.Vân",
+          "Thời gian học": "26/10/26 đến 26/10/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650725",
+      "ten_mon": "Bệnh học nội khoa",
+      "tin_chi": "3",
+      "lop": "DA23DC, DA23DB",
+      "buoi": [
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B71.101",
+          "Giảng viên": "N.T.Ngoãn",
+          "Thời gian học": "20/10/26 đến 20/10/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B71.402",
+          "Giảng viên": "T.S.Minh",
+          "Thời gian học": "24/10/26 đến 24/10/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "ONLINE_2",
+          "Giảng viên": "T.T.Lễ",
+          "Thời gian học": "31/10/26 đến 31/10/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650727",
+      "ten_mon": "Phương pháp nghiên cứu khoa học trong Dược học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B71.508",
+          "Giảng viên": "N.T.M.Hòa",
+          "Thời gian học": "01/10/26 đến 15/10/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "A42.217",
+          "Giảng viên": "N.T.M.Hòa",
+          "Thời gian học": "22/10/26 đến 22/10/26"
+        },
+        {
+          "Thứ": "6",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "3",
+          "Phòng": "D61.103",
+          "Giảng viên": "N.T.M.Hòa",
+          "Thời gian học": "30/10/26 đến 30/10/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650953",
+      "ten_mon": "Đảm bảo chất lượng thuốc đại cương",
+      "tin_chi": "2",
+      "lop": "DA23DB, DA23DC",
+      "buoi": [
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D61.401",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "03/10/26 đến 03/10/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D61.401",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "10/10/26 đến 10/10/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D61.401",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "17/10/26 đến 17/10/26"
+        },
+        {
+          "Thứ": "CN",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "04/10/26 đến 04/10/26"
+        },
+        {
+          "Thứ": "CN",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B71.103",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "11/10/26 đến 11/10/26"
+        },
+        {
+          "Thứ": "CN",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "E11.305",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "18/10/26 đến 18/10/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651310",
+      "ten_mon": "Dược lý thuốc tác động lên các hệ cơ quan",
+      "tin_chi": "3",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Tiết bắt đầu": "0",
+          "Số tiết": "4",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "26/10/26 đến 01/11/26"
+        },
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B11.409",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "06/10/26 đến 06/10/26"
+        },
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B11.409",
+          "Giảng viên": "L.P.Mỹ",
+          "Thời gian học": "13/10/26 đến 13/10/26"
+        },
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B11.409",
+          "Giảng viên": "L.P.Mỹ",
+          "Thời gian học": "20/10/26 đến 20/10/26"
+        },
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "2",
+          "Phòng": "B11.409",
+          "Giảng viên": "L.P.Mỹ",
+          "Thời gian học": "27/10/26 đến 27/10/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651311",
+      "ten_mon": "Dược lâm sàng đại cương",
+      "tin_chi": "3",
+      "lop": "DA23DB, DA23DC",
+      "buoi": [
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D31.104",
+          "Giảng viên": "N.T.N.Huyền",
+          "Thời gian học": "07/10/26 đến 07/10/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "3",
+          "Phòng": "B91.401",
+          "Giảng viên": "N.T.N.Huyền",
+          "Thời gian học": "14/10/26 đến 14/10/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "N.T.H.Thắm",
+          "Thời gian học": "24/10/26 đến 24/10/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "N.T.H.Thắm",
+          "Thời gian học": "31/10/26 đến 31/10/26"
+        }
+      ]
+    }
+  ]
+}

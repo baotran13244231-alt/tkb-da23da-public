@@ -1,0 +1,126 @@
+{
+  "thang": "2026-12",
+  "hoc_ky": "Học kỳ 1 - Năm học 2026 - 2027",
+  "mon_hoc": [
+    {
+      "ma_mon": "650725",
+      "ten_mon": "Bệnh học nội khoa",
+      "tin_chi": "3",
+      "lop": "DA23DC, DA23DB",
+      "buoi": [
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "B71.402",
+          "Giảng viên": "Đ.Đ.Khoa",
+          "Thời gian học": "14/12/26 đến 14/12/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "T.T.B.Phương",
+          "Thời gian học": "05/12/26 đến 05/12/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "2",
+          "Phòng": "B91.401",
+          "Giảng viên": "T.T.B.Phương",
+          "Thời gian học": "12/12/26 đến 12/12/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650727",
+      "ten_mon": "Phương pháp nghiên cứu khoa học trong Dược học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B21.207",
+          "Giảng viên": "T.Q.Thái",
+          "Thời gian học": "01/12/26 đến 01/12/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651310",
+      "ten_mon": "Dược lý thuốc tác động lên các hệ cơ quan",
+      "tin_chi": "3",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "C11.307",
+          "Giảng viên": "N.T.N.Huyền",
+          "Thời gian học": "02/12/26 đến 02/12/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "C11.307",
+          "Giảng viên": "N.T.N.Huyền",
+          "Thời gian học": "09/12/26 đến 09/12/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "C11.307",
+          "Giảng viên": "N.T.N.Huyền",
+          "Thời gian học": "16/12/26 đến 16/12/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "C11.307",
+          "Giảng viên": "N.T.N.Huyền",
+          "Thời gian học": "23/12/26 đến 23/12/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651311",
+      "ten_mon": "Dược lâm sàng đại cương",
+      "tin_chi": "3",
+      "lop": "DA23DB, DA23DC",
+      "buoi": [
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "E21.207",
+          "Giảng viên": "T.T.T.Tuyền",
+          "Thời gian học": "05/12/26 đến 05/12/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "E21.207",
+          "Giảng viên": "T.T.T.Tuyền",
+          "Thời gian học": "19/12/26 đến 19/12/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D61.401",
+          "Giảng viên": "T.T.T.Tuyền",
+          "Thời gian học": "26/12/26 đến 26/12/26"
+        }
+      ]
+    }
+  ]
+}

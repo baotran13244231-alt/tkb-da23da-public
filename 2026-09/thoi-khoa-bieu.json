@@ -1,0 +1,204 @@
+{
+  "thang": "2026-09",
+  "hoc_ky": "Học kỳ 1 - Năm học 2026 - 2027",
+  "mon_hoc": [
+    {
+      "ma_mon": "650104",
+      "ten_mon": "Truyền thông và giáo dục sức khoẻ",
+      "tin_chi": "2",
+      "lop": "DA23DC, DA23DB",
+      "buoi": [
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "E11.305",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "09/09/26 đến 09/09/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "E11.305",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "16/09/26 đến 16/09/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "23/09/26 đến 23/09/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "H.T.X.Linh",
+          "Thời gian học": "30/09/26 đến 30/09/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650216",
+      "ten_mon": "Độc chất học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "A42.301",
+          "Giảng viên": "P.N.T.Vân",
+          "Thời gian học": "28/09/26 đến 28/09/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650725",
+      "ten_mon": "Bệnh học nội khoa",
+      "tin_chi": "3",
+      "lop": "DA23DC, DA23DB",
+      "buoi": [
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B71.402",
+          "Giảng viên": "T.C.Nhân",
+          "Thời gian học": "07/09/26 đến 07/09/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B71.402",
+          "Giảng viên": "T.H.Minh",
+          "Thời gian học": "14/09/26 đến 14/09/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "3",
+          "Phòng": "D51.104",
+          "Giảng viên": "T.H.Minh",
+          "Thời gian học": "21/09/26 đến 21/09/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "2",
+          "Phòng": "D51.104",
+          "Giảng viên": "T.H.Minh",
+          "Thời gian học": "28/09/26 đến 28/09/26"
+        },
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "8",
+          "Số tiết": "2",
+          "Phòng": "D51.104",
+          "Giảng viên": "N.T.Ngoãn",
+          "Thời gian học": "28/09/26 đến 28/09/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650727",
+      "ten_mon": "Phương pháp nghiên cứu khoa học trong Dược học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Tiết bắt đầu": "0",
+          "Số tiết": "2",
+          "Giảng viên": "T.Q.Thái",
+          "Thời gian học": "07/09/26 đến 13/09/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "D61.102",
+          "Giảng viên": "N.T.M.Hòa",
+          "Thời gian học": "24/09/26 đến 24/09/26"
+        },
+        {
+          "Thứ": "CN",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "2",
+          "Phòng": "B31.105",
+          "Giảng viên": "T.Q.Thái",
+          "Thời gian học": "13/09/26 đến 13/09/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650953",
+      "ten_mon": "Đảm bảo chất lượng thuốc đại cương",
+      "tin_chi": "2",
+      "lop": "DA23DB, DA23DC",
+      "buoi": [
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D61.401",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "26/09/26 đến 26/09/26"
+        },
+        {
+          "Thứ": "CN",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "E11.305",
+          "Giảng viên": "T.T.Q.Hào",
+          "Thời gian học": "27/09/26 đến 27/09/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651310",
+      "ten_mon": "Dược lý thuốc tác động lên các hệ cơ quan",
+      "tin_chi": "3",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "D61.401",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "22/09/26 đến 22/09/26"
+        },
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "E21.206",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "29/09/26 đến 29/09/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B91.401",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "16/09/26 đến 16/09/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B11.407",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "19/09/26 đến 19/09/26"
+        }
+      ]
+    }
+  ]
+}

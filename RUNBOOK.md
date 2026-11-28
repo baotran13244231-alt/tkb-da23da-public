@@ -34,20 +34,22 @@ Bảng có 23 cột. Chọn đúng học kỳ trước khi trích. Chạy:
 })()
 ```
 
-## 3. Ghi JSON
+## 3. Ghi JSON và tách theo tháng
 
-- `json.loads` chuỗi trả về; thêm `exported_at` = ISO-8601 giờ địa phương.
-- Bản công khai: KHÔNG thêm tên, mã sinh viên, lớp, ngành. Bản riêng có thể giữ khối `student`.
-- Kiểm chứng: tổng `len(c.sessions)` phải bằng `document.querySelectorAll('table')[0].rows.length - 1`.
+- `json.loads` chuỗi trả về. Bản công khai: KHÔNG thêm tên, mã sinh viên, lớp, ngành.
+- Với mỗi buổi, đọc ngày trong `Thời gian học` (`dd/mm/yy đến dd/mm/yy`). Ghi buổi vào folder `<YYYY-MM>/` tương ứng với tháng bắt đầu; nếu khoảng thời gian qua nhiều tháng thì ghi vào từng tháng đó.
+- Mỗi folder chứa `thoi-khoa-bieu.json` với cấu trúc `{thang, hoc_ky, mon_hoc:[{ma_mon, ten_mon, tin_chi, lop, buoi:[...]}]}`. Giữ các trường có giá trị, bỏ trường rỗng.
+- Cập nhật `index.json` ở gốc với danh sách tháng, số buổi và số ký tự.
+- Kiểm chứng: mỗi file < 10.000 ký tự (Gemini chỉ đọc trọn đoạn đầu), và số buổi các tháng khớp với bảng gốc (buổi kéo dài nhiều tháng được tính ở mỗi tháng).
 
 ## 4. Đẩy lên GitHub
 
 ```bash
 cd D:/workspaceAgent/tkb-da23da-public
-git add thoi-khoa-bieu-hk1-2027-2028.json
+git add .
 git commit -m "Update semester timetable"
 git push
-gh api repos/baotran13244231-alt/tkb-da23da-public/contents/<tên-file>  # đọc lại, so nội dung
+gh api repos/baotran13244231-alt/tkb-da23da-public/contents/index.json  # đọc lại, so nội dung
 ```
 
 Giữ repo công khai chỉ với dữ liệu đã lọc. Nếu cần bản có thông tin cá nhân, dùng repo riêng `tkb-da23da` — không public repo đó vì lịch sử commit cũ chứa dữ liệu gốc.

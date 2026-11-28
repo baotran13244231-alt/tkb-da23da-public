@@ -1,0 +1,22 @@
+{
+  "thang": "2027-01",
+  "hoc_ky": "Học kỳ 1 - Năm học 2026 - 2027",
+  "mon_hoc": [
+    {
+      "ma_mon": "651311",
+      "ten_mon": "Dược lâm sàng đại cương",
+      "tin_chi": "3",
+      "lop": "DA23DB, DA23DC",
+      "buoi": [
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B71.402",
+          "Giảng viên": "T.T.T.Tuyền",
+          "Thời gian học": "02/01/27 đến 02/01/27"
+        }
+      ]
+    }
+  ]
+}

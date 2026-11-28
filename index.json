@@ -1,0 +1,36 @@
+{
+  "hoc_ky": "Học kỳ 1 - Năm học 2026 - 2027",
+  "chu_thich": "Mỗi tháng một folder, file thoi-khoa-bieu.json. Các buổi kéo dài nhiều tháng xuất hiện ở từng tháng tương ứng.",
+  "thang": [
+    {
+      "thang": "2026-09",
+      "file": "2026-09/thoi-khoa-bieu.json",
+      "so_buoi": 19,
+      "ky_tu": 5159
+    },
+    {
+      "thang": "2026-10",
+      "file": "2026-10/thoi-khoa-bieu.json",
+      "so_buoi": 29,
+      "ky_tu": 7508
+    },
+    {
+      "thang": "2026-11",
+      "file": "2026-11/thoi-khoa-bieu.json",
+      "so_buoi": 18,
+      "ky_tu": 4764
+    },
+    {
+      "thang": "2026-12",
+      "file": "2026-12/thoi-khoa-bieu.json",
+      "so_buoi": 11,
+      "ky_tu": 3170
+    },
+    {
+      "thang": "2027-01",
+      "file": "2027-01/thoi-khoa-bieu.json",
+      "so_buoi": 1,
+      "ky_tu": 471
+    }
+  ]
+}

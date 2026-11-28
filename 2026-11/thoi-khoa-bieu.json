@@ -1,0 +1,188 @@
+{
+  "thang": "2026-11",
+  "hoc_ky": "Học kỳ 1 - Năm học 2026 - 2027",
+  "mon_hoc": [
+    {
+      "ma_mon": "650216",
+      "ten_mon": "Độc chất học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "2",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "D61.102",
+          "Giảng viên": "H.T.H.Ngọc",
+          "Thời gian học": "02/11/26 đến 16/11/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650725",
+      "ten_mon": "Bệnh học nội khoa",
+      "tin_chi": "3",
+      "lop": "DA23DC, DA23DB",
+      "buoi": [
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B71.402",
+          "Giảng viên": "N.T.T.Duy",
+          "Thời gian học": "03/11/26 đến 03/11/26"
+        },
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "B71.101",
+          "Giảng viên": "N.T.T.Duy",
+          "Thời gian học": "10/11/26 đến 10/11/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "B71.101",
+          "Giảng viên": "T.S.Minh",
+          "Thời gian học": "14/11/26 đến 14/11/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "2",
+          "Phòng": "ONLINE_2",
+          "Giảng viên": "N.T.M.Trinh",
+          "Thời gian học": "14/11/26 đến 14/11/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "650727",
+      "ten_mon": "Phương pháp nghiên cứu khoa học trong Dược học",
+      "tin_chi": "2",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Thứ": "3",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "B31.103",
+          "Giảng viên": "T.Q.Thái",
+          "Thời gian học": "17/11/26 đến 17/11/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "B91.202",
+          "Giảng viên": "N.T.M.Hòa",
+          "Thời gian học": "05/11/26 đến 05/11/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "3",
+          "Phòng": "D61.102",
+          "Giảng viên": "N.B.Vân",
+          "Thời gian học": "12/11/26 đến 12/11/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "3",
+          "Phòng": "D61.102",
+          "Giảng viên": "T.T.Huỳnh",
+          "Thời gian học": "19/11/26 đến 19/11/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "2",
+          "Phòng": "D61.102",
+          "Giảng viên": "T.T.Huỳnh",
+          "Thời gian học": "26/11/26 đến 26/11/26"
+        },
+        {
+          "Thứ": "5",
+          "Tiết bắt đầu": "3",
+          "Số tiết": "2",
+          "Phòng": "B91.202",
+          "Giảng viên": "N.B.Vân",
+          "Thời gian học": "05/11/26 đến 05/11/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651310",
+      "ten_mon": "Dược lý thuốc tác động lên các hệ cơ quan",
+      "tin_chi": "3",
+      "lop": "DA23DA",
+      "buoi": [
+        {
+          "Tiết bắt đầu": "0",
+          "Số tiết": "4",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "26/10/26 đến 01/11/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "C11.307",
+          "Giảng viên": "N.M.Nhật",
+          "Thời gian học": "04/11/26 đến 11/11/26"
+        },
+        {
+          "Thứ": "4",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "C11.307",
+          "Giảng viên": "L.P.Mỹ",
+          "Thời gian học": "18/11/26 đến 25/11/26"
+        }
+      ]
+    },
+    {
+      "ma_mon": "651311",
+      "ten_mon": "Dược lâm sàng đại cương",
+      "tin_chi": "3",
+      "lop": "DA23DB, DA23DC",
+      "buoi": [
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "1",
+          "Số tiết": "4",
+          "Phòng": "E21.206",
+          "Giảng viên": "N.T.H.Thắm",
+          "Thời gian học": "07/11/26 đến 07/11/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "3",
+          "Số tiết": "2",
+          "Phòng": "B71.101",
+          "Giảng viên": "T.T.T.Tuyền",
+          "Thời gian học": "14/11/26 đến 14/11/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "B71.402",
+          "Giảng viên": "N.T.H.Thắm",
+          "Thời gian học": "21/11/26 đến 21/11/26"
+        },
+        {
+          "Thứ": "7",
+          "Tiết bắt đầu": "6",
+          "Số tiết": "4",
+          "Phòng": "E21.206",
+          "Giảng viên": "N.T.H.Thắm",
+          "Thời gian học": "28/11/26 đến 28/11/26"
+        }
+      ]
+    }
+  ]
+}
